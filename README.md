@@ -1,3 +1,5 @@
+# MaxAB B2B Retail Wallet Optimization
+
 ## Business Problem:
 MaxAB requires an operational and financial audit of its wallet recharge mechanisms to minimize processing costs and optimize manual collection logistics.
 
